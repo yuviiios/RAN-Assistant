@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.env.local
+
+# Models / indexes / data artifacts
+embeddings/*
+!embeddings/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+*.faiss
+*.bin
+*.pt
+*.gguf
+
+# Frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log

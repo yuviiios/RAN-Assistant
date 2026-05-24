@@ -1,0 +1,31 @@
+fastapi>=0.115
+uvicorn[standard]>=0.30
+pydantic>=2.7
+pydantic-settings>=2.4
+python-dotenv>=1.0
+httpx>=0.27
+orjson>=3.10
+loguru>=0.7
+
+# RAG stack (used in later steps)
+sentence-transformers>=3.0
+faiss-cpu>=1.8
+rank-bm25>=0.2.2
+numpy>=1.26
+scikit-learn>=1.5
+
+# Document parsing
+pypdf>=4.3
+python-docx>=1.1
+beautifulsoup4>=4.12
+lxml>=5.2
+
+# Tokenization / utils
+tiktoken>=0.7
+tqdm>=4.66
+
+# Optional vector backend
+qdrant-client>=1.10
+
+# Eval
+pandas>=2.2
